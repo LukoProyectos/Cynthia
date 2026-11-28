@@ -19,27 +19,37 @@
   "heroMeta2": "Romance · Aventura · Complicidad",
   "heroMeta3": "Temporadas ∞",
   "giftMsg": "No eras tan chueco, amorcito.\n\nAquí tienes tu entrada para Hablando Huevadas. No cualquiera, la última del año.\n\nPrepárate para reírnos toda la noche 🥳",
-  "giftImg": "",
+  "giftImg": "img/entrada-hablando-huevadas-el-u-e9e81c.jpg",
   "chapters": [
     {
       "t": "El día que nos conocimos",
       "d": "No hay foto, pero aquí una idea.",
-      "img": ""
+      "img": "img/coqueteo-en-la-fiesta-morada-9e99ab.jpg"
     },
     {
       "t": "El primer encuentro",
       "d": "Mensaje encriptado. Confío en que lo entenderás.",
-      "img": ""
+      "img": "img/gemini-generated-image-e5efdb.jpg"
     },
     {
       "t": "La primera cita",
       "d": "Claramente lo que más disfrutamos.",
-      "img": ""
+      "img": "img/gemini-generated-image-nrgh03n-13ec68.jpg"
     },
     {
       "t": "El primer ¨te amo¨",
       "d": "",
-      "img": ""
+      "img": "img/4fc9d911-ffd8-4dca-acf2-b2cf6d-416d41.jpg"
+    },
+    {
+      "t": "La comida más especial",
+      "d": "",
+      "img": "img/whatsapp-image-2026-11-28-at-1-15677a.jpg"
+    },
+    {
+      "t": "Y los capítulos que aún nos faltan",
+      "d": "Coming soon.",
+      "img": "img/images-1-c4030a.jpg"
     }
   ],
   "trips": [
